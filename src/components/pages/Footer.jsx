@@ -157,11 +157,11 @@ export default function Footer() {
                   <span className="min-w-0 break-words">
                     Greenfield Housing India Pvt Ltd,
                     <br />
-                    No.14/15, A1, Sitra Road, Kalapatti,
+                    No.238/1A, Green Field, (Crown City), Sathy Main Road
                     <br />
-                    Near BOSCH Global Software Technologies,
+                    Near Indian Oil Petrol Bump Sarcarsamakulam, Kovilpalayam,
                     <br />
-                    Coimbatore - 641 048.
+                    Coimbatore 
                     <span className="mt-1 inline-flex items-center gap-1 text-[10px] font-semibold text-emerald-300 sm:text-xs">
                       View on map
                       <ArrowUpRight className="h-3 w-3" />

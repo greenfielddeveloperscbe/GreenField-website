@@ -643,11 +643,13 @@ export default function Contact() {
                 <p className={eyebrowClass}>Corporate Office</p>
 
                 <address className="mt-2 break-words text-xs not-italic leading-6 text-[#536052] sm:text-sm">
-                  No. 14/15, A1, Sitra Road,
-                  <br />
-                  Kalapatti, near BOSCH Global Software Technologies,
-                  <br />
-                  Coimbatore, Tamil Nadu – 641048
+                    Greenfield Housing India Pvt Ltd,
+                    <br />
+                    No.238/1A, Green Field, (Crown City), Sathy Main Road
+                    <br />
+                    Near Indian Oil Petrol Bump Sarcarsamakulam, Kovilpalayam,
+                    <br />
+                    Coimbatore 
                 </address>
 
                 <a
@@ -708,7 +710,7 @@ export default function Contact() {
             </h3>
 
             <p className="contact-description mt-2 max-w-xl text-xs leading-6 text-[#6d786e] sm:text-sm">
-              Kalapatti, Coimbatore — near BOSCH Global Software Technologies.
+              Sathy Main Road, Near Indian Oil Petrol Bump Sarcarsamakulam, Kovilpalayam
             </p>
           </div>
 
@@ -748,7 +750,7 @@ export default function Contact() {
                 <p className={eyebrowClass}>Address</p>
 
                 <p className="mt-2 text-xs leading-6 text-[#536052] sm:text-sm">
-                  Sitra Road, Kalapatti
+                  Sarcarsamakulam , Kovilpalayam
                   <br />
                   Coimbatore – 641048
                 </p>
@@ -780,9 +782,7 @@ export default function Contact() {
                 <p className={eyebrowClass}>Landmark</p>
 
                 <p className="mt-2 text-xs leading-6 text-[#536052] sm:text-sm">
-                  Near BOSCH Global
-                  <br />
-                  Software Technologies
+                  Sarcarsamakulam, Kovilpalayam
                 </p>
               </div>
             </div>
