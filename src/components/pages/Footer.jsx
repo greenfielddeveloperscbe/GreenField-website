@@ -41,7 +41,7 @@ const socials = [
   {
     icon: Facebook,
     label: "Facebook",
-    href: "https://www.facebook.com/profile.php?id=61564948162389",
+    href: "https://www.facebook.com/profile.php?id=61584170914041",
   },
 ];
 
